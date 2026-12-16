@@ -152,6 +152,8 @@ exclude:
   - package.json
   - tmp
   - vendor
+  - talkmap
+  - markdown_generator
 keep_files:
   - .git
   - .svn
